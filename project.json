@@ -1,0 +1,68 @@
+{
+  "format": 1,
+  "name": "Protobench live check",
+  "license": "CERN-OHL-P-2.0",
+  "author": "3D New Era AI",
+  "firmware": "blink.hex",
+  "repository": "leandrodaf/protobench-live-check",
+  "parts": [
+    {
+      "id": "R1",
+      "kind": "resistor",
+      "ohms": 220.0,
+      "legs": [
+        "c8",
+        "c12"
+      ]
+    },
+    {
+      "id": "D1",
+      "kind": "led",
+      "color": "red",
+      "legs": [
+        "d12",
+        "d13"
+      ]
+    },
+    {
+      "id": "S1",
+      "kind": "button",
+      "legs": [
+        "e20",
+        "f20"
+      ]
+    }
+  ],
+  "wires": [
+    {
+      "from": "D8",
+      "to": "a8",
+      "color": "#e0a526"
+    },
+    {
+      "from": "D2",
+      "to": "a20",
+      "color": "#3f7fd9"
+    },
+    {
+      "from": "GND",
+      "to": "B-3",
+      "color": "#2b2d31"
+    },
+    {
+      "from": "a13",
+      "to": "B-13",
+      "color": "#2b2d31"
+    },
+    {
+      "from": "j20",
+      "to": "T-20",
+      "color": "#2b2d31"
+    },
+    {
+      "from": "T-30",
+      "to": "B-30",
+      "color": "#2b2d31"
+    }
+  ]
+}

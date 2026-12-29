@@ -4,6 +4,7 @@
   "license": "CERN-OHL-P-2.0",
   "author": "3D New Era AI",
   "firmware": "blink.hex",
+  "source": "blink.c",
   "repository": "leandrodaf/protobench-live-check",
   "parts": [
     {
